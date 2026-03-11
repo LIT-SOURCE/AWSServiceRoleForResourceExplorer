@@ -1,25 +1,47 @@
-## AWS Amplify React+Vite Starter Template
+## Music Voice Studio (Indian Song Production)
 
-This repository provides a starter template for creating applications using React+Vite and AWS Amplify, emphasizing easy setup for authentication, API, and database capabilities.
+A mobile-friendly and desktop-friendly web app with white, clean UI for voice creation, text-to-speech, and Indian song production workflows.
 
-## Overview
+## Key features
 
-This template equips you with a foundational React application integrated with AWS Amplify, streamlined for scalability and performance. It is ideal for developers looking to jumpstart their project with pre-configured AWS services like Cognito, AppSync, and DynamoDB.
+- Sign in / Login flow (local demo auth and session).
+- Human voice profile setup:
+  - custom voice sample upload,
+  - Indian language selection,
+  - browser voice engine selection,
+  - pitch/rate/volume controls.
+- Google-style clean white UI with touch-friendly tabs.
+- Studio AI production workflow:
+  - Indian song knowledge guidance (style, taal, scale hint, instruments),
+  - style + mood + era + tempo controls,
+  - remix level control,
+  - automatic beat preview generation,
+  - instrument pack selection,
+  - auto lyric generation,
+  - sing mode using human voice + beat preview.
+- Download results:
+  - lyrics `.txt`,
+  - full project result `.json`.
 
-## Features
+## Technical note
 
-- **Authentication**: Setup with Amazon Cognito for secure user authentication.
-- **API**: Ready-to-use GraphQL endpoint with AWS AppSync.
-- **Database**: Real-time database powered by Amazon DynamoDB.
+The app uses browser `speechSynthesis` and Web Audio APIs. Neural voice cloning and studio-grade music generation are simulated client-side and depend on browser capabilities.
 
-## Deploying to AWS
+## Run locally
 
-For detailed instructions on deploying your application, refer to the [deployment section](https://docs.amplify.aws/react/start/quickstart/#deploy-a-fullstack-app-to-aws) of our documentation.
+```bash
+npm install
+npm run dev
+```
 
-## Security
+## Build
 
-See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
+```bash
+npm run build
+```
 
-## License
+## Lint
 
-This library is licensed under the MIT-0 License. See the LICENSE file.
+```bash
+npm run lint
+```
