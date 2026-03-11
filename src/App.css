@@ -1,42 +1,159 @@
+:root {
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #202124;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f9fa;
+  color: #202124;
+}
+
 #root {
-  max-width: 1280px;
+  min-height: 100vh;
+}
+
+.app-shell,
+.auth-shell {
+  max-width: 920px;
   margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+  padding: 12px;
 }
 
 .card {
-  padding: 2em;
+  background: #ffffff;
+  border: 1px solid #e0e3e7;
+  border-radius: 18px;
+  padding: 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 2px rgba(60, 64, 67, 0.15);
 }
 
-.read-the-docs {
-  color: #888;
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+.sub {
+  color: #5f6368;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stack {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.93rem;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  background: #fff;
+  color: #202124;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+button {
+  cursor: pointer;
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #fff;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(0.97);
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.auth-card .segmented {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+button.active {
+  background: #0b57d0;
+  border-color: #0b57d0;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  width: auto;
+  background: #eef3fd;
+  color: #1f1f1f;
+  border-color: #d2e3fc;
+}
+
+.chip.active {
+  background: #1a73e8;
+  color: #fff;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inline input {
+  width: auto;
+}
+
+.insight {
+  background: #f1f3f4;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.warn {
+  color: #b3261e;
+  padding: 0 4px;
+}
+
+@media (min-width: 768px) {
+  .app-shell,
+  .auth-shell {
+    padding: 20px;
+  }
+
+  .actions {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
